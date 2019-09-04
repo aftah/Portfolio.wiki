@@ -27,5 +27,4 @@
 * Engine => Unity
 
 
-
-# [https://aftah.itch.io/](ICHIO Profile)
+# [Ichio Profile](https://aftah.itch.io/)

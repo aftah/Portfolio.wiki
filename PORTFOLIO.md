@@ -11,7 +11,7 @@
 * made in two weeks
 * Engine => Unity
 
-[Mecha.io](https://petrus.itch.io/mechaio)
+> [Mecha.io](https://petrus.itch.io/mechaio)
 
 
 
@@ -22,4 +22,4 @@
 * ported to VR Google Cardboard
 * made in 2 days
 * Engine => Unity
-[TrumpHunt](https://petrus.itch.io/trumphunt)
+> [TrumpHunt](https://petrus.itch.io/trumphunt)
